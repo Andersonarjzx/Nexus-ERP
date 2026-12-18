@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <title>Nexus ERP | Painel do gestor</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%237c5cff%22/%3E%3Ctext x=%2216%22 y=%2223%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2219%22 fill=%22white%22 text-anchor=%22middle%22%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/erp.css">
+</head>
+<body>
+  <aside class="side" id="side">
+    <a href="../" class="brand"><span class="brand-mark">N</span>Nexus <small>ERP</small></a>
+    <nav class="side-nav">
+      <button class="active" data-view="dashboard"><i class="ri-dashboard-3-line"></i> Dashboard</button>
+      <button data-view="ordens"><i class="ri-file-list-3-line"></i> Ordens de serviço <span class="badge" id="badgeOpen">0</span></button>
+      <button data-view="clientes"><i class="ri-group-line"></i> Clientes</button>
+      <button data-view="servicos"><i class="ri-tools-line"></i> Serviços</button>
+      <button data-view="estoque"><i class="ri-archive-line"></i> Estoque <span class="badge warn" id="badgeLow">0</span></button>
+      <button data-view="financeiro"><i class="ri-money-dollar-circle-line"></i> Financeiro</button>
+    </nav>
+    <div class="side-foot">
+      <a href="../"><i class="ri-store-2-line"></i> Ver site da loja</a>
+      <button id="resetBtn"><i class="ri-refresh-line"></i> Restaurar dados demo</button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <button class="icon-btn" id="sideToggle" aria-label="Abrir menu"><i class="ri-menu-2-line"></i></button>
+      <div>
+        <h1 id="viewTitle">Dashboard</h1>
+        <p class="sub" id="today"></p>
+      </div>
+      <div class="search"><i class="ri-search-line"></i><input id="search" type="search" placeholder="Buscar cliente, OS, serviço..."></div>
+      <button class="btn btn-main" id="newBtn"><i class="ri-add-line"></i> Nova OS</button>
+    </header>
+
+    <section class="view" id="view"></section>
+  </div>
+
+  <dialog id="modal">
+    <form method="dialog" id="modalForm">
+      <h2 id="modalTitle">Nova ordem de serviço</h2>
+      <div id="modalBody"></div>
+      <menu>
+        <button value="cancel" class="btn btn-soft" formnovalidate>Cancelar</button>
+        <button value="ok" class="btn btn-main" id="modalOk">Salvar</button>
+      </menu>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../js/store.js"></script>
+  <script src="../js/erp.js"></script>
+</body>
+</html>

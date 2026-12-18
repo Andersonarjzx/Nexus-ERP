@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexus — assistência técnica, manutenção e instalação com agendamento online.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Nexus | Serviços técnicos sob medida</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%237c5cff%22/%3E%3Ctext x=%2216%22 y=%2223%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2219%22 fill=%22white%22 text-anchor=%22middle%22%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand"><span class="brand-mark">N</span>Nexus</a>
+      <nav class="menu" id="menu">
+        <a href="#servicos">Serviços</a>
+        <a href="#como">Como funciona</a>
+        <a href="#depoimentos">Clientes</a>
+        <a href="#orcamento">Orçamento</a>
+        <a href="erp/" class="menu-erp"><i class="ri-dashboard-3-line"></i> Área do gestor</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><i class="ri-menu-3-line"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow"><i class="ri-flashlight-line"></i> Atendimento em até 24h</p>
+          <h1>Tudo que sua casa e sua empresa precisam, <span class="hl">em um só lugar.</span></h1>
+          <p class="hero-sub">Assistência técnica, manutenção, redes e instalações com técnicos certificados, preço fechado antes de começar e garantia de 90 dias.</p>
+          <div class="hero-cta">
+            <a href="#orcamento" class="btn btn-main">Pedir orçamento grátis</a>
+            <a href="#servicos" class="btn btn-soft">Ver serviços</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong data-count="2480">0</strong><span>serviços entregues</span></li>
+            <li><strong data-count="98" data-suffix="%">0</strong><span>clientes satisfeitos</span></li>
+            <li><strong data-count="90" data-suffix=" dias">0</strong><span>de garantia</span></li>
+          </ul>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="hc-head"><span class="hc-dot"></span> Ordem de serviço #1042</div>
+          <div class="hc-row"><i class="ri-computer-line"></i><div><b>Formatação + backup</b><small>Notebook Dell · Cliente: Marina S.</small></div></div>
+          <div class="hc-steps">
+            <span class="done">Recebido</span><span class="done">Diagnóstico</span><span class="now">Em execução</span><span>Pronto</span>
+          </div>
+          <div class="hc-foot"><span>Previsão: hoje, 17h</span><b>R$ 149,90</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servicos">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Catálogo</p>
+          <h2>Serviços mais pedidos</h2>
+          <div class="filters" id="filters" role="tablist">
+            <button class="chip active" data-cat="todos">Todos</button>
+            <button class="chip" data-cat="tecnologia">Tecnologia</button>
+            <button class="chip" data-cat="casa">Casa</button>
+            <button class="chip" data-cat="empresa">Empresa</button>
+          </div>
+        </div>
+        <div class="services" id="services"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="como">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Processo</p><h2>Como funciona</h2></div>
+        <ol class="steps">
+          <li><span>1</span><h3>Peça o orçamento</h3><p>Escolha o serviço e conte o que precisa. Leva menos de 1 minuto.</p></li>
+          <li><span>2</span><h3>Receba o preço fechado</h3><p>Um técnico confirma o valor e o horário. Sem surpresas no final.</p></li>
+          <li><span>3</span><h3>Acompanhe tudo</h3><p>Sua ordem de serviço é aberta no nosso sistema e você recebe cada atualização.</p></li>
+          <li><span>4</span><h3>Garantia de 90 dias</h3><p>Se algo der errado, voltamos sem custo adicional.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="depoimentos">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Depoimentos</p><h2>Quem já contratou</h2></div>
+        <div class="reviews">
+          <figure><blockquote>“Instalaram a rede do escritório inteiro num sábado. Zero dor de cabeça na segunda.”</blockquote><figcaption><b>Ricardo M.</b> · Escritório contábil</figcaption></figure>
+          <figure><blockquote>“Meu notebook voltou mais rápido que novo e eu acompanhei cada etapa pelo celular.”</blockquote><figcaption><b>Marina S.</b> · Designer</figcaption></figure>
+          <figure><blockquote>“Preço combinado foi o preço pago. Já virei cliente fixo para a manutenção do ar.”</blockquote><figcaption><b>Paula R.</b> · Residencial</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="orcamento">
+      <div class="container quote-grid">
+        <div>
+          <p class="eyebrow">Orçamento</p>
+          <h2>Conte o que você precisa</h2>
+          <p class="muted">O pedido entra direto como uma nova ordem de serviço no ERP Nexus. Abra a <a href="erp/">Área do gestor</a> depois de enviar para ver ele lá.</p>
+          <ul class="perks">
+            <li><i class="ri-shield-check-line"></i> Técnicos verificados</li>
+            <li><i class="ri-price-tag-3-line"></i> Preço fechado antes de começar</li>
+            <li><i class="ri-time-line"></i> Resposta em até 2 horas úteis</li>
+          </ul>
+        </div>
+        <form class="quote" id="quoteForm" novalidate>
+          <label>Nome<input name="nome" required autocomplete="name" placeholder="Seu nome"></label>
+          <label>Telefone<input name="telefone" required autocomplete="tel" placeholder="(86) 99999-0000"></label>
+          <label>Serviço<select name="servico" id="serviceSelect" required></select></label>
+          <label>Detalhes<textarea name="detalhes" rows="3" placeholder="Ex.: notebook não liga depois de uma queda"></textarea></label>
+          <button class="btn btn-main" type="submit">Enviar pedido</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="brand"><span class="brand-mark">N</span>Nexus</a>
+      <p>Projeto demonstrativo de <a href="https://github.com/Andersonarjzx" target="_blank" rel="noopener">Anderson Costa</a> · Site + ERP em HTML, CSS e JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/store.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
